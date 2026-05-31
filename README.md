@@ -36,9 +36,9 @@ The Power Bi dashboard consists of 4 pages:
 
 ## Dashboard Screenshots
 ### Executive Overview
-![Executive Overview](4_Power_bi/Dashboard_Screenshots/1_Executive_Overview.png)
+![Executive Overview](4_power_bi/Dashboard_Screenshots/1_Executive_Overview.png)
 ### Attrition Drivers Analysis
-![Attrition Drivers Analysis](4_Power_bi/Dashboard_Screenshots/2_Attrition_Drivers_Analysis.png)
+![Attrition Drivers Analysis](4_power_bi/Dashboard_Screenshots/2_Attrition_Drivers_Analysis.png)
 ### Performance Analysis
 ![Performance Analysis](4_power_bi/Dashboard_Screenshots/3_Performance_Analysis.png)
 ### Insights & Risk Analysis
